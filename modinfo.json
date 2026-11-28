@@ -2,7 +2,7 @@
   "name": "tuya",
   "title": "Tuya v2",
   "module_name": "tuya",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "devices",
   "author": "mambursoft",
   "support": "https://github.com/mambursoft/majordomo-tuya-v2/issues",
